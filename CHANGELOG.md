@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-03
+
+### Changed
+
+- Released for the new Deep Rock Galactic season. Nothing else changed.
+
 ## [0.4.0] - 2026-11-24
 
 ### Added
@@ -68,7 +74,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Far flare shadows fade out smoothly with the engine's own shadow fade.
 - Settings page in Mod Hub.
 
-[unreleased]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.4.0...HEAD
+[unreleased]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/byrodi/umbra-shadows-drg/compare/v0.1.0...v0.2.0
